@@ -14,18 +14,21 @@ const booksPage = new BooksPage(page);
 
 // Fetch credentials securely 
 // loaded via dotenv process
-const username =process.env.USER_NAME;
-const password =process.env.PASSWORD;
+const username=process.env.USER_NAME;
+const password=process.env.PASSWORD;
 
+//await page.waitForTimeout(3000);
 // Execution Flow
 
     await loginPage.navigateToLogin();
     //await loginPage.login(username,password)
-    await loginPage.login(process.env.USERNAME, process.env.PASSWORD);
+    await loginPage.login(username,password);
    // await loginPage.login('aarti1', 'Welcome@12345'); 
 
+   //await page.waitForTimeout(3000);
+
 // Post-Login Validations
-     // await page.waitForTimeout(30);
+      //await page.waitForTimeout(3000);
       const displayedUser =await booksPage.getUserNameText();
       const logOutBUttonTitle=await booksPage.getLogOutbuttonTitle();
 

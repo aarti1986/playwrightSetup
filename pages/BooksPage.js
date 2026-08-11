@@ -8,8 +8,8 @@
  constructor(page) {
 
         this.page = page;
-        this.userNameLabel = page.locator("//label[@id='userName-value']");
-        this.logoutButton = page.locator("//button[text()='Logout']");
+        this.userNameLabel = page.locator('#userName-value'); 
+        this.logoutButton= page.locator("//button[text()='Logout']");
 
     }
 

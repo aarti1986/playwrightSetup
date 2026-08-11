@@ -15,7 +15,7 @@ class LoginPage{
         this.page= page;
         this.usernameInput=page.locator("//input[@id='userName']");
         this.passwordInput=page.locator("//input[@id='password']");
-        this.loginButton=page.locator("//button[text()='login']");
+        this.loginButton=page.locator("//button[text()='Login']");
 
      }
 
@@ -27,7 +27,7 @@ class LoginPage{
    async navigateToLogin(){
 
     //await this.page.goto("/login");
-    await this.page.goto("https://demoqa.com");
+    await this.page.goto("https://demoqa.com/login");
    }
 
 //ii. log in with valid user name and password
